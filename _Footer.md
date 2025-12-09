@@ -1,0 +1,1 @@
+(c) Antonio Tamairón. 2025. @Hash6iron
