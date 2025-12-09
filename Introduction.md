@@ -36,4 +36,5 @@ Optionals
 * Switch button
 * Case
 
-#### How to assembly PowaDCR
+### 2. How to assembly PowaDCR
+***
