@@ -5,7 +5,9 @@
 Must have parts
 * Audiokit board
   * Link to Audiokit details: https://vdoc.ai-thinker.com/en/esp32-audio-kit
-    
+
+    <img alt="image" src="https://github.com/user-attachments/assets/b1d18fee-6b47-4dcc-a45f-644ed457b3b4" />    
+
     Detalis:
     - 3.5mm output jack - line out (earphones jack)
     - 3.5mm input jack - line in (Line in jack)
@@ -16,7 +18,7 @@ Must have parts
     - Power supply: Micro-usb 5V 2A
       - Recomended use a dual micro-usb connector to power supplied both micro-usb connectos at the same time.
 
-        <img alt="image" src="https://github.com/user-attachments/assets/b1d18fee-6b47-4dcc-a45f-644ed457b3b4" />
+        
 
 * TFT screen (HMI)
   * TJC4832T035_011
