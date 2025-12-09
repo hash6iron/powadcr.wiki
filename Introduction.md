@@ -1,6 +1,6 @@
 (In progress)
 
-### PARTS LIST
+### Recomended parts list.
 
 Must have parts
 * Audiokit board
@@ -32,5 +32,4 @@ Optionals
 * Switch button
 * Case
 
-### 2. How to assembly PowaDCR
-***
+### How to assembly PowaDCR
