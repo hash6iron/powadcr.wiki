@@ -16,9 +16,7 @@ Must have parts
     - Power supply: Micro-usb 5V 2A
       - Recomended use a dual micro-usb connector to power supplied both micro-usb connectos at the same time.
 
-
-
-    <img alt="image" src="https://github.com/user-attachments/assets/b1d18fee-6b47-4dcc-a45f-644ed457b3b4" />
+        <img alt="image" src="https://github.com/user-attachments/assets/b1d18fee-6b47-4dcc-a45f-644ed457b3b4" />
 
 * TFT screen (HMI)
   * TJC4832T035_011
