@@ -21,8 +21,12 @@ Must have parts
         
 
 * TFT screen (HMI)
-  * TJC4832T035_011
-  * TJC4832T135_011
+  * TJC4832T035_01R or TJC4832T035_01C
+  * TJC4832T135_011R or TJC4832T135_01C
+  
+  NOTEs: 
+  * (R) Resistive or (C) Capacitive. 
+  * Without metal frame if you want to use oficial case (https://www.thingiverse.com/thing:7037367)
 
 * Female to Female dupons cables
 
