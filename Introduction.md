@@ -1,10 +1,6 @@
 (In progress)
 
-### 1. What do you need.
-
-***
-
-**PARTS LIST**
+### PARTS LIST
 
 Must have parts
 * Audiokit board
