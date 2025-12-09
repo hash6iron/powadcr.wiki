@@ -22,7 +22,7 @@ Must have parts
 
 
 
-    <img width="1537" height="850" alt="image" src="https://github.com/user-attachments/assets/b1d18fee-6b47-4dcc-a45f-644ed457b3b4" />
+    <img alt="image" src="https://github.com/user-attachments/assets/b1d18fee-6b47-4dcc-a45f-644ed457b3b4" />
 
 * TFT screen (HMI)
   * TJC4832T035_011
