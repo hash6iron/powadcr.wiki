@@ -1,5 +1,7 @@
 # POWADCR Wiki
 
+![POWADCR running with the touchscreen interface](https://github.com/hash6iron/powadcr/blob/main/doc/powadcr_sp_1.jpg?raw=true)
+
 Welcome to the POWADCR documentation. This wiki covers the device, first-time setup, touchscreen interface, supported formats and common troubleshooting.
 
 ## Pages
